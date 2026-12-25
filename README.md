@@ -1,2 +1,3 @@
 # app-privacy
-Privacy policies for my Android apps
+
+Privacy policies for the apps by Ocean Games.
